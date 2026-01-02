@@ -61,24 +61,12 @@ public class Pedido {
 
     public String toString(){
         return "Seu pedido: "+
-        " Sabor: "+sabor+
-        ", Formato: "+formato+
-        ", Recheio: "+recheio+
-        ", Tamanho: "+tamanho+
-        ",- Quantidade: "+quantidade;
+             " Sabor: "+sabor+
+              ", Formato: "+formato+
+              ", Recheio: "+recheio+
+               ", Tamanho: "+tamanho+
+               ", Quantidade: "+quantidade;
 
-//        return """
-//                Seu pedido: """ +
-//                """
-//                        sabor= """ +sabor+
-//                """
-//                        , formato= """+formato+
-//                """
-//                        , recheio="""+recheio+
-//                """
-//                        , tamanho=""" +tamanho+
-//                """
-//                        , quantidade=""" +quantidade+'.';
     }
 
 }
